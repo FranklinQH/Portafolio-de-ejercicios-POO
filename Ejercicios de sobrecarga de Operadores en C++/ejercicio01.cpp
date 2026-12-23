@@ -6,8 +6,8 @@ using namespace std;
 class Fraccion {
     int num, den;
 public:
-    Fraccion(int n = 0, int d = 1) {
-        if (d == 0){
+    Fraccion(int n = 0, int d = 1){
+        if(d == 0){
             cout << "Advertencia: El denominador no puede ser cero. Se asigno 1." << endl;
             den = 1;
         }
@@ -17,39 +17,38 @@ public:
         num = n;
     }
 
-    Fraccion operator+(const Fraccion& otra) const {
+    Fraccion operator+(const Fraccion& otra) const{
         return Fraccion(num * otra.den + otra.num * den, den * otra.den);
     }
 
-    Fraccion operator-(const Fraccion& otra) const {
+    Fraccion operator-(const Fraccion& otra) const{
         return Fraccion(num * otra.den - otra.num * den, den * otra.den);
     }
 
-    Fraccion operator/(const Fraccion& otra) const {
-        if (otra.num == 0){
-            cout << "Error: No se puede dividir entre una fraccion con numerador cero." << endl;
+    Fraccion operator/(const Fraccion& otra) const{
+        if(otra.num == 0){
+            cout << "No se puede dividir entre una fraccion con numerador cero." << endl;
             return Fraccion(0, 1);
         }
         return Fraccion(num * otra.den, den * otra.num);
     }
-
-    void mostrar() const {
-        cout << num << "/" << den;
+    void mostrar() const{
+        cout<<num<<"/"<< den;
     }
 };
 
-int main() {
+int main(){
     int n1, d1, n2, d2;
-    cout << "Ingrese numerador de fraccion 1: ";
-    cin >> n1;
-    cout << "Ingrese denominador de fraccion 1: ";
-    cin >> d1;
-    cout << "Ingrese numerador de fraccion 2: ";
-    cin >> n2;
-    cout << "Ingrese denominador de fraccion 2: ";
-    cin >> d2;
+    cout<<"Ingrese numerador de fraccion 1: ";
+    cin>>n1;
+    cout<<"Ingrese denominador de fraccion 1: ";
+    cin>>d1;
+    cout<<"Ingrese numerador de fraccion 2: ";
+    cin>>n2;
+    cout<<"Ingrese denominador de fraccion 2: ";
+    cin>>d2;
 
-    if (d1 == 0 || d2 == 0){
+    if(d1 == 0 || d2 == 0){
         cout << "Error: El denominador no puede ser cero." << endl;
         return 0;
     }
@@ -60,22 +59,22 @@ int main() {
     Fraccion suma = f1 + f2;
     Fraccion resta = f1 - f2;
 
-    cout << "Suma: ";
+    cout<<"Suma: ";
     suma.mostrar();
-    cout << endl;
+    cout<<endl;
 
-    cout << "Resta: ";
+    cout<<"Resta: ";
     resta.mostrar();
-    cout << endl;
+    cout<< endl;
 
-    if (n2 != 0){
+    if(n2 != 0){
         Fraccion division = f1 / f2;
-        cout << "Division: ";
+        cout<<"Division: ";
         division.mostrar();
-        cout << endl;
+        cout <<endl;
     }
     else{
-        cout << "Division: No se puede dividir entre cero." << endl;
+        cout<<"Division: No se puede dividir entre cero."<<endl;
     }
     return 0;
 }
