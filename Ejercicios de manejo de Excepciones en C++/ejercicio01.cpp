@@ -1,4 +1,4 @@
-/* 01. Division de numeros
+/* 1. Division de numeros
     Desarrollar un programa que solicite dos numeros y realice su division usando try, throw y catch.*/
 #include <iostream>
 using namespace std;
