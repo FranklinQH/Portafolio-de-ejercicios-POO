@@ -1,4 +1,4 @@
-/* 03. Acceso a un vector
+/* 3. Acceso a un vector
     Crear un vector de cinco elementos y solicitar una posicion al usuario validando el rango 0 a 4.*/
 #include <iostream>
 #include <vector>
