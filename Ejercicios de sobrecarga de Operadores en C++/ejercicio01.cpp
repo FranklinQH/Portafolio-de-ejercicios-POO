@@ -1,4 +1,4 @@
-/* 01. Clase Fraccion
+/* 1. Clase Fraccion
     Sobrecargar +, - y /. Mostrar cada resultado como numerador/denominador y validar que el denominador no sea cero.*/
 #include <iostream>
 using namespace std;
