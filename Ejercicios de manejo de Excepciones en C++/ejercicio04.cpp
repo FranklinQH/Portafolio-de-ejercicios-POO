@@ -1,4 +1,4 @@
-/* 04. Calculadora basica
+/* 4. Calculadora basica
     Implementar una calculadora con suma, resta, multiplicacion y division usando excepciones.*/
 #include <iostream>
 using namespace std;
