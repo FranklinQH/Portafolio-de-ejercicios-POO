@@ -1,4 +1,4 @@
-/* 02. Validacion de edad
+/* 2. Validacion de edad
     Solicitar la edad de una persona y lanzar una excepcion si el valor ingresado es negativo.*/
 #include <iostream>
 using namespace std;
