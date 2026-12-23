@@ -1,5 +1,5 @@
 /* 2. Comparacion de fracciones
-    Sobrecargar == y < para comparar fracciones equivalentes y determinar cual representa un valor menor.*/
+     Sobrecargar == y < para comparar fracciones equivalentes y determinar cual representa un valor menor.*/
 #include <iostream>
 using namespace std;
 
