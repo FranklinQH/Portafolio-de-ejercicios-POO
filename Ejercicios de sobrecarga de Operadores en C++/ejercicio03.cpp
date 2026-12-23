@@ -1,4 +1,4 @@
-/* 03. Clase persona
+/* 3. Clase persona
     Sobrecargar los operadores +, - y == en relacion a la edad (anios, meses, dias) de la persona.*/
 #include <iostream>
 #include <string>
